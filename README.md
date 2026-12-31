@@ -83,6 +83,15 @@ The output bundle is generated inside the `build/` directory, pre-configured for
 
 ---
 
+### Production Bundle (Measured via GitHub Actions CI, Run [`52976645367`](https://github.com/dimrishashank/virtualenvi/actions/runs/52976645367))
+
+- **Tests:** `5/5` passing React Testing Library checks (`Header`, `HeroSection`, `Footer`, `ContactForm`, and `App` theme persistence)
+- **`main.7518b629.js`:** `124.01 kB` gzipped (`372K` raw)
+- **`main.061e11d7.css`:** `10.69 kB` gzipped (`55K` raw)
+- **`453.1cfa87f4.chunk.js`:** `1.76 kB` gzipped (`4.4K` raw)
+
+---
+
 ## 👥 Team Collaboration & Git Attribution
 
 This repository hosts a **collaborative internship web platform** built for Mayatopia Technologies (`virtualenvi.netlify.app`). In full transparency regarding Git commit history:
