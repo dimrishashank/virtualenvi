@@ -1,0 +1,36 @@
+name: CI (React Tests & Production Build)
+
+on:
+  push:
+    branches: [ master ]
+  pull_request:
+    branches: [ master ]
+  workflow_dispatch:
+
+jobs:
+  test-and-build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js 18
+        uses: actions/setup-node@v4
+        with:
+          node-version: "18"
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Run React Testing Library suite
+        run: CI=true npm test -- --watchAll=false
+
+      - name: Build production bundle & print real bundle sizes
+        run: |
+          CI=false npm run build
+          echo "### Production Bundle Breakdown" >> "$GITHUB_STEP_SUMMARY"
+          echo '```text' >> "$GITHUB_STEP_SUMMARY"
+          ls -lh build/static/js/*.js build/static/css/*.css | tee -a "$GITHUB_STEP_SUMMARY"
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
+          test -f build/_redirects

@@ -2,6 +2,7 @@
 
 A mobile-first, responsive web application engineered with React.js, modern CSS3, and fluid declarative animations powered by Framer Motion.
 
+[![CI](https://github.com/dimrishashank/virtualenvi/actions/workflows/ci.yml/badge.svg)](https://github.com/dimrishashank/virtualenvi/actions/workflows/ci.yml)
 [![Live Demo](https://img.shields.io/badge/Demo-virtualenvi.netlify.app-blue?style=flat&logo=netlify)](https://virtualenvi.netlify.app)
 [![React](https://img.shields.io/badge/React-18.x-61DAFB?style=flat&logo=react&logoColor=black)](https://reactjs.org/)
 [![Framer Motion](https://img.shields.io/badge/Motion-Framer_Motion-black?style=flat&logo=framer)](https://www.framer.com/motion/)
@@ -86,7 +87,7 @@ The output bundle is generated inside the `build/` directory, pre-configured for
 
 This repository hosts a **collaborative internship web platform** built for Mayatopia Technologies (`virtualenvi.netlify.app`). In full transparency regarding Git commit history:
 - Primary Git commit history in this mirrored repository was pushed via collaborator **Sahil Narang (`Sahil390`)** (`37` commits) and **`missn-dot`** (`1` commit).
-- Repository cleanup, architecture documentation, environment hygiene (`.env.example`, `.idea/` removal), and deployment verification were completed by **Shashank Dimri (`dimrishashank`)**.
+- Repository cleanup, architecture documentation, environment hygiene (`.env.example`, `.idea/` removal), React Testing Library suite (`src/App.test.js`), GitHub Actions CI (`.github/workflows/ci.yml`), and deployment verification were completed by **Shashank Dimri (`dimrishashank`)**.
 - Original commit authorship is intentionally preserved unchanged.
 
 ---
