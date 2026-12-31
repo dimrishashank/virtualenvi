@@ -10,6 +10,11 @@ A mobile-first, responsive web application engineered with React.js, modern CSS3
 
 ---
 
+<!-- measurement-notes-v2 -->
+> **[Measure layout work across two builds](docs/layout-comparison.md)**
+> Component tests and bundle sizes describe build quality. The layout comparison measures browser work during a chosen interaction.
+<!-- /measurement-notes-v2 -->
+
 ## 🌐 Live Application
 
 Explore the deployed platform: **[virtualenvi.netlify.app](https://virtualenvi.netlify.app)**
