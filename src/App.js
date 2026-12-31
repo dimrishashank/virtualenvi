@@ -120,7 +120,12 @@ function App() {
   }, [theme]);
 
   useEffect(() => {
-    if (window.performance && window.performance.navigation.type === window.performance.navigation.TYPE_RELOAD) {
+    const navEntries = window.performance?.getEntriesByType?.('navigation');
+    const isReload =
+      (Array.isArray(navEntries) && navEntries[0]?.type === 'reload') ||
+      (window.performance?.navigation &&
+        window.performance.navigation.type === window.performance.navigation.TYPE_RELOAD);
+    if (isReload) {
       sessionStorage.clear();
     }
     const hasVisited = sessionStorage.getItem('hasVisited');
