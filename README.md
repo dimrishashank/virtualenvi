@@ -82,6 +82,15 @@ The output bundle is generated inside the `build/` directory, pre-configured for
 
 ---
 
+## 👥 Team Collaboration & Git Attribution
+
+This repository hosts a **collaborative internship web platform** built for Mayatopia Technologies (`virtualenvi.netlify.app`). In full transparency regarding Git commit history:
+- Primary Git commit history in this mirrored repository was pushed via collaborator **Sahil Narang (`Sahil390`)** (`37` commits) and **`missn-dot`** (`1` commit).
+- Repository cleanup, architecture documentation, environment hygiene (`.env.example`, `.idea/` removal), and deployment verification were completed by **Shashank Dimri (`dimrishashank`)**.
+- Original commit authorship is intentionally preserved unchanged.
+
+---
+
 ## 📄 License
 
 This project is licensed under the MIT License.
